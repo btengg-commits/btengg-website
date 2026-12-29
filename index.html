@@ -9,6 +9,7 @@
   <meta property="og:description" content="Engineering automation, simulation, physics AI and practical learning for modern engineering teams." />
   <meta property="og:type" content="website" />
   <title>BestTech Engineering | Engineering, Connected.</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -18,16 +19,16 @@
       --ink-2: #0b192a;
       --panel: #102238;
       --panel-2: #132b42;
-      --paper: #f3f6f8;
+      --paper: #F8F1F5;
       --white: #f7fafc;
       --muted: #a8b7c7;
-      --muted-dark: #526174;
+      --muted-dark: #4A4A4A;
       --line: rgba(205, 225, 240, .15);
-      --line-light: rgba(7, 17, 31, .12);
-      --cyan: #57d8e8;
-      --blue: #6d9eff;
-      --lime: #c4ed75;
-      --violet: #a99aff;
+      --line-light: rgba(74, 74, 74, .16);
+      --cyan: #6A0038;
+      --blue: #8E315D;
+      --lime: #F8F1F5;
+      --violet: #B96A8A;
       --radius: 20px;
       --max: 1180px;
       --sans: 'Manrope', 'Segoe UI', sans-serif;
@@ -57,13 +58,13 @@
     .section-copy { color: var(--muted); max-width: 590px; font-size: 1rem; }
     .light .section-copy { color: var(--muted-dark); }
     .accent { color: var(--cyan); }
-    .gradient-text { background: linear-gradient(100deg, #f7fafc 8%, #78e3ed 52%, #a99aff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .gradient-text { background: linear-gradient(100deg, #f7fafc 8%, #D9A7BE 52%, #B96A8A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .mono { font-family: var(--mono); }
     .topbar { position: sticky; top: 0; z-index: 50; background: rgba(7,17,31,.84); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line); }
     .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; min-width: 220px; }
-    .brand-mark { width: 43px; height: 39px; border: 1px solid rgba(87,216,232,.65); border-radius: 9px; display: grid; place-items: center; color: var(--cyan); font: 700 13px var(--display); letter-spacing: -.08em; position: relative; }
-    .brand-mark::after { content: ''; position: absolute; right: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 15px rgba(196,237,117,.6); }
+    .brand-mark { width: 43px; height: 39px; border: 1px solid rgba(106,0,56,.65); border-radius: 9px; display: grid; place-items: center; color: var(--cyan); font: 700 13px var(--display); letter-spacing: -.08em; position: relative; }
+    .brand-mark::after { content: ''; position: absolute; right: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 15px rgba(248,241,245,.6); }
     .brand-name { display: block; font: 700 16px/1.1 var(--display); letter-spacing: -.03em; }
     .brand-sub { display: block; margin-top: 4px; color: #9fb0c2; font: 400 9px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; }
     .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 30px); color: #c2ced9; font-size: 12px; font-weight: 700; }
@@ -74,7 +75,7 @@
     .nav-cta:hover,.btn:hover { transform: translateY(-2px); }
     .menu-toggle { display: none; border: 1px solid var(--line); color: var(--white); background: transparent; border-radius: 10px; width: 44px; height: 42px; font-size: 20px; }
     .hero { min-height: 690px; padding: 94px 0 88px; overflow: hidden; position: relative; background: radial-gradient(ellipse at 76% 44%, rgba(38,110,153,.22), transparent 38%), linear-gradient(135deg, #07111f 0%, #0a1b2e 60%, #0b1b30 100%); }
-    .hero::before { content: ''; position: absolute; inset: 0; opacity: .18; background-image: linear-gradient(rgba(143,187,218,.13) 1px, transparent 1px), linear-gradient(90deg, rgba(143,187,218,.13) 1px, transparent 1px); background-size: 58px 58px; mask-image: linear-gradient(90deg, black, transparent 88%); pointer-events: none; }
+    .hero::before { content: ''; position: absolute; inset: 0; opacity: .18; background-image: linear-gradient(rgba(217,217,217,.13) 1px, transparent 1px), linear-gradient(90deg, rgba(217,217,217,.13) 1px, transparent 1px); background-size: 58px 58px; mask-image: linear-gradient(90deg, black, transparent 88%); pointer-events: none; }
     .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 36px; position: relative; z-index: 1; }
     .hero-copy { padding: 10px 0 25px; }
     .hero h1 span { display: block; }
@@ -97,11 +98,11 @@
     .trust-tags span::before { content: '↗'; color: var(--cyan); margin-right: 7px; }
     .pillars { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; }
     .pillar { min-height: 260px; border: 1px solid var(--line); border-radius: var(--radius); padding: 25px; background: linear-gradient(145deg, rgba(19,43,66,.86), rgba(12,29,47,.72)); position: relative; overflow: hidden; transition: transform .25s ease, border-color .25s ease; }
-    .pillar:hover { transform: translateY(-5px); border-color: rgba(87,216,232,.5); }
+    .pillar:hover { transform: translateY(-5px); border-color: rgba(106,0,56,.5); }
     .pillar-num { color: var(--cyan); font: 400 11px var(--mono); }
-    .pillar-icon { width: 46px; height: 46px; margin: 27px 0 22px; display: grid; place-items: center; border: 1px solid rgba(87,216,232,.35); border-radius: 13px; color: var(--cyan); }
+    .pillar-icon { width: 46px; height: 46px; margin: 27px 0 22px; display: grid; place-items: center; border: 1px solid rgba(106,0,56,.35); border-radius: 13px; color: var(--cyan); }
     .pillar p { color: var(--muted); font-size: 13px; line-height: 1.75; margin-bottom: 0; }
-    .pillar .corner { position: absolute; width: 100px; height: 100px; right: -45px; bottom: -45px; border: 1px solid rgba(87,216,232,.13); border-radius: 50%; }
+    .pillar .corner { position: absolute; width: 100px; height: 100px; right: -45px; bottom: -45px; border: 1px solid rgba(106,0,56,.13); border-radius: 50%; }
     .automation-layout { display: grid; grid-template-columns: .75fr 1.25fr; gap: 70px; align-items: start; }
     .automation-intro { position: sticky; top: 120px; }
     .automation-intro .btn { margin-top: 22px; }
@@ -117,7 +118,7 @@
     .simulation-intro > div:first-child { max-width: 710px; }
     .sim-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
     .sim-card { border: 1px solid var(--line); border-radius: 17px; padding: 24px; background: rgba(255,255,255,.025); min-height: 225px; transition: background .2s ease, transform .2s ease; }
-    .sim-card:hover { background: rgba(87,216,232,.06); transform: translateY(-3px); }
+    .sim-card:hover { background: rgba(106,0,56,.06); transform: translateY(-3px); }
     .sim-card .sim-index { color: var(--cyan); font: 400 10px var(--mono); }
     .sim-card h3 { margin: 22px 0 10px; }
     .sim-card p { color: var(--muted); font-size: 12px; line-height: 1.8; margin-bottom: 0; }
@@ -128,7 +129,7 @@
     .ai-stack { border: 1px solid var(--line); border-radius: 22px; padding: 22px; background: rgba(255,255,255,.025); position: relative; }
     .stack-row { display: grid; grid-template-columns: 52px 1fr auto; gap: 15px; align-items: center; padding: 17px 12px; border-bottom: 1px solid var(--line); }
     .stack-row:last-child { border-bottom: 0; }
-    .stack-icon { width: 42px; height: 42px; border: 1px solid rgba(87,216,232,.35); color: var(--cyan); display: grid; place-items: center; border-radius: 12px; font: 500 11px var(--mono); }
+    .stack-icon { width: 42px; height: 42px; border: 1px solid rgba(106,0,56,.35); color: var(--cyan); display: grid; place-items: center; border-radius: 12px; font: 500 11px var(--mono); }
     .stack-row p { color: var(--muted); font-size: 11px; margin: 4px 0 0; }
     .stack-state { color: var(--lime); font: 400 9px var(--mono); text-transform: uppercase; }
     .ai-capabilities { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; margin-top: 28px; }
@@ -140,17 +141,17 @@
     .academy-card.dark { background: #102238; color: var(--white); border-color: var(--line); }
     .academy-card p { color: #637386; font-size: 13px; max-width: 450px; }
     .academy-card.dark p { color: var(--muted); }
-    .academy-card .eyebrow { color: #277b8b; }
+    .academy-card .eyebrow { color: #6A0038; }
     .academy-card.dark .eyebrow { color: var(--cyan); }
     .academy-card .arrow-link { display: inline-flex; margin-top: 15px; font-size: 12px; font-weight: 800; gap: 10px; }
-    .academy-card .decor { position: absolute; right: -35px; bottom: -55px; width: 190px; height: 190px; border: 1px solid rgba(87,216,232,.25); border-radius: 50%; box-shadow: 0 0 0 22px rgba(87,216,232,.04), 0 0 0 45px rgba(87,216,232,.03); }
+    .academy-card .decor { position: absolute; right: -35px; bottom: -55px; width: 190px; height: 190px; border: 1px solid rgba(106,0,56,.25); border-radius: 50%; box-shadow: 0 0 0 22px rgba(106,0,56,.04), 0 0 0 45px rgba(106,0,56,.03); }
     .industries { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
     .industry { border: 1px solid var(--line); padding: 18px; border-radius: 12px; color: #c4d0dc; font-size: 12px; background: rgba(255,255,255,.02); }
     .industry span { display: block; color: var(--cyan); font: 400 9px var(--mono); margin-bottom: 10px; }
     .approach { display: grid; grid-template-columns: repeat(4,1fr); gap: 0; counter-reset: step; }
     .step { padding: 22px 22px 20px 0; border-top: 1px solid var(--line-light); position: relative; }
     .step:not(:last-child) { margin-right: 22px; }
-    .step-num { color: #278a98; font: 400 10px var(--mono); }
+    .step-num { color: #8E315D; font: 400 10px var(--mono); }
     .step h3 { margin: 16px 0 9px; font-size: 1.08rem; }
     .step p { color: #627286; font-size: 12px; line-height: 1.75; margin: 0; }
     .insight-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
@@ -162,10 +163,10 @@
     .insight-body h3 { margin: 12px 0 9px; font-size: 1.1rem; }
     .insight-body p { color: var(--muted); font-size: 12px; line-height: 1.75; margin-bottom: 0; }
     .contact { background: linear-gradient(125deg, #123047, #0a1a2c 60%, #101a34); position: relative; overflow: hidden; }
-    .contact::after { content: ''; position: absolute; right: -120px; top: -200px; width: 520px; height: 520px; border: 1px solid rgba(87,216,232,.18); border-radius: 50%; box-shadow: 0 0 0 45px rgba(87,216,232,.025), 0 0 0 90px rgba(87,216,232,.02); }
+    .contact::after { content: ''; position: absolute; right: -120px; top: -200px; width: 520px; height: 520px; border: 1px solid rgba(106,0,56,.18); border-radius: 50%; box-shadow: 0 0 0 45px rgba(106,0,56,.025), 0 0 0 90px rgba(106,0,56,.02); }
     .contact-inner { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: end; gap: 50px; }
     .contact-inner > div:first-child { max-width: 700px; }
-    .contact-mail { white-space: nowrap; border-bottom: 1px solid rgba(87,216,232,.6); padding-bottom: 8px; color: var(--cyan); font: 500 16px var(--mono); }
+    .contact-mail { white-space: nowrap; border-bottom: 1px solid rgba(106,0,56,.6); padding-bottom: 8px; color: var(--cyan); font: 500 16px var(--mono); }
     footer { background: #050c15; padding: 36px 0; color: #8799aa; }
     .footer-inner { display: flex; justify-content: space-between; gap: 30px; align-items: center; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 20px; font-size: 11px; }
@@ -216,14 +217,41 @@
       .footer-links { margin-top: 22px; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*::before,*::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } .reveal { opacity: 1; transform: none; } }
+
+    /* BestTech Engineering official brand system */
+    .topbar { background: rgba(248,241,245,.97); border-bottom: 1px solid rgba(106,0,56,.16); }
+    .brand { min-width: 0; }
+    .brand-logo { display: block; width: clamp(205px, 21vw, 258px); height: auto; max-height: 66px; object-fit: contain; }
+    .nav-links { color: #4A4A4A; }
+    .nav-links a:hover { color: #6A0038; }
+    .nav-cta, .btn-primary { background: #6A0038; color: #F8F1F5; }
+    .nav-cta:hover, .btn-primary:hover { background: #4F002A; }
+    .menu-toggle { color: #6A0038; border-color: rgba(106,0,56,.25); }
+    .hero { background: radial-gradient(ellipse at 76% 44%, rgba(106,0,56,.28), transparent 40%), linear-gradient(135deg, #07111f 0%, #17101a 58%, #24101c 100%); }
+    .hero::before { background-image: linear-gradient(rgba(217,217,217,.10) 1px, transparent 1px), linear-gradient(90deg, rgba(217,217,217,.10) 1px, transparent 1px); }
+    .gradient-text { background: linear-gradient(100deg, #F8F1F5 8%, #D9A7BE 55%, #6A0038 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .trust-strip { background: #100B11; }
+    .contact { background: linear-gradient(125deg, #6A0038, #321326 60%, #100B11); }
+    .contact-mail { color: #F8F1F5; border-color: rgba(248,241,245,.65); }
+    footer { background: #F8F1F5; color: #4A4A4A; border-top: 1px solid rgba(106,0,56,.14); }
+    .footer-brand { background: #FFFFFF; border: 1px solid rgba(106,0,56,.12); border-radius: 10px; padding: 7px 12px; display: inline-flex; }
+    .footer-brand .brand-logo { width: 220px; max-height: 66px; }
+    .footer-small { color: #4A4A4A; }
+    .footer-links a { color: #4A4A4A; }
+    .footer-links a:hover { color: #6A0038; }
+    .section.light { background: #F8F1F5; }
+    .eyebrow { color: #D9A7BE; }
+    .section.light .eyebrow { color: #6A0038; }
+    .academy-card .eyebrow { color: #6A0038; }
+    .scope-note { border-left-color: #6A0038; }
+    @media (max-width: 720px) { .brand-logo { width: 195px; max-height: 58px; } .nav-links { background: #F8F1F5; } .nav-links a { color: #4A4A4A; border-color: rgba(106,0,56,.12); } }
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="container nav">
       <a class="brand" href="#home" aria-label="BestTech Engineering home">
-        <span class="brand-mark">BTE</span>
-        <span><span class="brand-name">BestTech Engineering</span><span class="brand-sub">Engineering · Automation · Intelligence</span></span>
+        <img class="brand-logo" src="assets/bte-logo.png" alt="BTE BestTech Engineering" />
       </a>
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="#automation">Automation</a>
@@ -257,8 +285,8 @@
           <div class="floating-label fl-three"><b>03 / INTELLIGENCE</b>Data · Models · Decisions</div>
           <svg viewBox="0 0 620 520" role="img" aria-label="Abstract mesh geometry with simulation contours">
             <defs>
-              <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58d9e8" stop-opacity=".85"/><stop offset=".5" stop-color="#6d9eff" stop-opacity=".55"/><stop offset="1" stop-color="#a99aff" stop-opacity=".18"/></linearGradient>
-              <radialGradient id="glow"><stop offset="0" stop-color="#57d8e8" stop-opacity=".26"/><stop offset="1" stop-color="#57d8e8" stop-opacity="0"/></radialGradient>
+              <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6A0038" stop-opacity=".85"/><stop offset=".5" stop-color="#8E315D" stop-opacity=".55"/><stop offset="1" stop-color="#B96A8A" stop-opacity=".18"/></linearGradient>
+              <radialGradient id="glow"><stop offset="0" stop-color="#6A0038" stop-opacity=".26"/><stop offset="1" stop-color="#6A0038" stop-opacity="0"/></radialGradient>
               <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
             </defs>
             <circle cx="330" cy="260" r="225" fill="url(#glow)"/>
@@ -272,14 +300,14 @@
             <g transform="translate(92 72) rotate(-14 230 180)">
               <path d="M80 270 L160 100 L330 55 L445 145 L400 310 L220 370 Z" fill="url(#surface)" fill-opacity=".18" stroke="#75dce9" stroke-opacity=".8" stroke-width="1.4"/>
               <path d="M80 270 L220 370 L400 310 M160 100 L220 370 M330 55 L400 310 M445 145 L220 370 M80 270 L330 55 M160 100 L445 145" fill="none" stroke="#78d6e8" stroke-opacity=".62" stroke-width="1"/>
-              <g stroke="#6d9eff" stroke-opacity=".55" stroke-width=".8">
+              <g stroke="#8E315D" stroke-opacity=".55" stroke-width=".8">
                 <path d="M110 205 L390 220 M135 155 L425 180 M180 95 L420 270 M120 300 L360 90 M180 340 L440 150"/>
                 <path d="M120 170 L160 100 L445 145 M95 240 L400 310 M160 100 L80 270"/>
               </g>
-              <g fill="#c4ed75"><circle cx="160" cy="100" r="4"/><circle cx="330" cy="55" r="4"/><circle cx="445" cy="145" r="4"/><circle cx="400" cy="310" r="4"/><circle cx="220" cy="370" r="4"/><circle cx="80" cy="270" r="4"/></g>
+              <g fill="#F8F1F5"><circle cx="160" cy="100" r="4"/><circle cx="330" cy="55" r="4"/><circle cx="445" cy="145" r="4"/><circle cx="400" cy="310" r="4"/><circle cx="220" cy="370" r="4"/><circle cx="80" cy="270" r="4"/></g>
             </g>
-            <g fill="#57d8e8"><circle cx="525" cy="145" r="4"/><circle cx="95" cy="420" r="3"/><circle cx="470" cy="390" r="3"/></g>
-            <g stroke="#57d8e8" stroke-opacity=".5"><path d="M525 145 h35 M95 420 h-28 M470 390 v24"/></g>
+            <g fill="#6A0038"><circle cx="525" cy="145" r="4"/><circle cx="95" cy="420" r="3"/><circle cx="470" cy="390" r="3"/></g>
+            <g stroke="#6A0038" stroke-opacity=".5"><path d="M525 145 h35 M95 420 h-28 M470 390 v24"/></g>
             <text x="440" y="128" fill="#a9bdcd" font-family="DM Mono, monospace" font-size="9">FIELD / 03</text>
             <text x="52" y="448" fill="#a9bdcd" font-family="DM Mono, monospace" font-size="9">MESH / 3D</text>
           </svg>
@@ -431,9 +459,9 @@
       <div class="container">
         <div class="section-head reveal"><div><div class="eyebrow">Technical perspectives</div><h2>Ideas for the <span class="gradient-text">next engineering workflow.</span></h2></div><p class="section-copy">A developing knowledge library on practical engineering automation, simulation quality, data foundations and physics-aware AI.</p></div>
         <div class="insight-grid">
-          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true"><g fill="none" stroke="#5ad7e5" stroke-opacity=".7"><path d="M20 120 L95 35 L165 90 L235 25 L335 85"/><path d="M20 140 L95 55 L165 110 L235 45 L335 105" stroke-opacity=".25"/><path d="M95 35 V55 M165 90 V110 M235 25 V45" stroke-dasharray="3 4"/></g><g fill="#c4ed75"><circle cx="95" cy="35" r="4"/><circle cx="165" cy="90" r="4"/><circle cx="235" cy="25" r="4"/></g><g fill="#9cb0c3" font-family="DM Mono" font-size="8"><text x="18" y="18">INPUT</text><text x="280" y="145">OUTPUT</text></g></svg></div><div class="insight-body"><span class="insight-type">Workflow architecture</span><h3>Designing a reliable simulation automation pipeline</h3><p>How to connect geometry, meshing, solver execution, post-processing and review without creating a fragile chain of scripts.</p></div></article>
-          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true"><g stroke="#6d9eff" stroke-opacity=".45" fill="none"><path d="M35 120 C70 35 110 35 145 85 S220 135 255 70 S310 25 340 40"/><path d="M35 135 C70 50 110 50 145 100 S220 150 255 85 S310 40 340 55" stroke-dasharray="4 5"/></g><g fill="#57d8e8"><circle cx="35" cy="120" r="3"/><circle cx="145" cy="85" r="3"/><circle cx="255" cy="70" r="3"/><circle cx="340" cy="40" r="3"/></g><path d="M35 120 H340" stroke="#a7b7c7" stroke-opacity=".25" stroke-dasharray="2 6"/></svg></div><div class="insight-body"><span class="insight-type">Simulation data</span><h3>Making CAE data usable beyond the project folder</h3><p>Why consistent metadata, version control, naming rules and traceability matter when simulation results become a long-term engineering asset.</p></div></article>
-          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true"><g fill="none" stroke="#57d8e8" stroke-opacity=".6"><rect x="28" y="30" width="78" height="100" rx="6"/><rect x="141" y="30" width="78" height="100" rx="6"/><rect x="254" y="30" width="78" height="100" rx="6"/><path d="M106 80 H141 M219 80 H254"/><path d="M132 74 L141 80 L132 86 M245 74 L254 80 L245 86"/></g><g fill="#c4ed75" font-family="DM Mono" font-size="9" text-anchor="middle"><text x="67" y="85">PHYSICS</text><text x="180" y="85">DATA</text><text x="293" y="85">MODEL</text></g></svg></div><div class="insight-body"><span class="insight-type">Physics AI foundations</span><h3>Preparing engineering datasets for physics-aware ML</h3><p>From simulation fields and geometry to train/validation splits, physical constraints and uncertainty checks.</p></div></article>
+          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true"><g fill="none" stroke="#6A0038" stroke-opacity=".7"><path d="M20 120 L95 35 L165 90 L235 25 L335 85"/><path d="M20 140 L95 55 L165 110 L235 45 L335 105" stroke-opacity=".25"/><path d="M95 35 V55 M165 90 V110 M235 25 V45" stroke-dasharray="3 4"/></g><g fill="#F8F1F5"><circle cx="95" cy="35" r="4"/><circle cx="165" cy="90" r="4"/><circle cx="235" cy="25" r="4"/></g><g fill="#9cb0c3" font-family="DM Mono" font-size="8"><text x="18" y="18">INPUT</text><text x="280" y="145">OUTPUT</text></g></svg></div><div class="insight-body"><span class="insight-type">Workflow architecture</span><h3>Designing a reliable simulation automation pipeline</h3><p>How to connect geometry, meshing, solver execution, post-processing and review without creating a fragile chain of scripts.</p></div></article>
+          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true"><g stroke="#8E315D" stroke-opacity=".45" fill="none"><path d="M35 120 C70 35 110 35 145 85 S220 135 255 70 S310 25 340 40"/><path d="M35 135 C70 50 110 50 145 100 S220 150 255 85 S310 40 340 55" stroke-dasharray="4 5"/></g><g fill="#6A0038"><circle cx="35" cy="120" r="3"/><circle cx="145" cy="85" r="3"/><circle cx="255" cy="70" r="3"/><circle cx="340" cy="40" r="3"/></g><path d="M35 120 H340" stroke="#a7b7c7" stroke-opacity=".25" stroke-dasharray="2 6"/></svg></div><div class="insight-body"><span class="insight-type">Simulation data</span><h3>Making CAE data usable beyond the project folder</h3><p>Why consistent metadata, version control, naming rules and traceability matter when simulation results become a long-term engineering asset.</p></div></article>
+          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true"><g fill="none" stroke="#6A0038" stroke-opacity=".6"><rect x="28" y="30" width="78" height="100" rx="6"/><rect x="141" y="30" width="78" height="100" rx="6"/><rect x="254" y="30" width="78" height="100" rx="6"/><path d="M106 80 H141 M219 80 H254"/><path d="M132 74 L141 80 L132 86 M245 74 L254 80 L245 86"/></g><g fill="#F8F1F5" font-family="DM Mono" font-size="9" text-anchor="middle"><text x="67" y="85">PHYSICS</text><text x="180" y="85">DATA</text><text x="293" y="85">MODEL</text></g></svg></div><div class="insight-body"><span class="insight-type">Physics AI foundations</span><h3>Preparing engineering datasets for physics-aware ML</h3><p>From simulation fields and geometry to train/validation splits, physical constraints and uncertainty checks.</p></div></article>
         </div>
       </div>
     </section>
@@ -448,7 +476,7 @@
 
   <footer>
     <div class="container footer-inner">
-      <div><a class="brand" href="#home"><span class="brand-mark">BTE</span><span><span class="brand-name">BestTech Engineering</span><span class="brand-sub">Engineering · Automation · Intelligence</span></span></a><div class="footer-small">© <span id="year"></span> BestTech Engineering. All rights reserved. · Pune, India</div></div>
+      <div><a class="brand footer-brand" href="#home" aria-label="BestTech Engineering home"><img class="brand-logo" src="assets/bte-logo.png" alt="BTE BestTech Engineering" /></a><div class="footer-small">© <span id="year"></span> BestTech Engineering. All rights reserved. · Pune, India</div></div>
       <div class="footer-links"><a href="#automation">Automation</a><a href="#simulation">Simulation</a><a href="#physics-ai">Physics AI</a><a href="#academy">Academy</a><a href="mailto:info@btengg.com">Email us</a></div>
     </div>
   </footer>
