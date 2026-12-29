@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Engineering technical visualisation">
+ <defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111820"/><stop offset=".55" stop-color="#20272d"/><stop offset="1" stop-color="#11151a"/></linearGradient>
+ <linearGradient id="field" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0876bd"/><stop offset=".38" stop-color="#12c5c0"/><stop offset=".68" stop-color="#e7c94c"/><stop offset="1" stop-color="#a62d42"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e2e9ed"/><stop offset=".45" stop-color="#71818d"/><stop offset="1" stop-color="#26323b"/></linearGradient>
+ <linearGradient id="burgundy" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6a0038"/><stop offset="1" stop-color="#b44b76"/></linearGradient>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#aab8c4" stroke-opacity=".12" stroke-width="1"/></pattern>
+ <pattern id="mesh" width="32" height="28" patternUnits="userSpaceOnUse"><path d="M0 0L16 14L32 0M0 28L16 14L32 28M0 0V28M32 0V28" fill="none" stroke="#d6e5ee" stroke-opacity=".42" stroke-width="1.3"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs><rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/><g opacity=".45" stroke="#7d94a5" fill="none" stroke-width="5"><path d="M110 250H1390V650H110Z"/><path d="M110 250L230 160H1500L1390 250M110 650L230 740H1500L1390 650"/></g>
+<path d="M150 310C400 240 540 390 760 310S1160 240 1450 330L1450 580C1180 500 1010 650 770 560S380 640 150 550Z" fill="url(#field)" opacity=".72"/>
+<path d="M150 310C400 240 540 390 760 310S1160 240 1450 330L1450 580C1180 500 1010 650 770 560S380 640 150 550Z" fill="url(#mesh)" stroke="#d7e5ee" stroke-opacity=".65" stroke-width="3"/>
+<g fill="none" stroke="#d6f8ff" stroke-width="7" stroke-linecap="round" filter="url(#glow)"><path d="M70 410C350 300 470 470 720 400S1120 310 1510 430"/><path d="M70 470C350 360 470 530 720 460S1120 370 1510 490"/><path d="M70 530C350 420 470 590 720 520S1120 430 1510 550"/></g>
+<g fill="#f6f4ee"><circle cx="480" cy="350" r="12"/><circle cx="910" cy="425" r="12"/><circle cx="1220" cy="365" r="12"/></g><path d="M230 180H510" stroke="#6a0038" stroke-width="12"/></svg>
