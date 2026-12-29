@@ -245,6 +245,57 @@
     .academy-card .eyebrow { color: #6A0038; }
     .scope-note { border-left-color: #6A0038; }
     @media (max-width: 720px) { .brand-logo { width: 195px; max-height: 58px; } .nav-links { background: #F8F1F5; } .nav-links a { color: #4A4A4A; border-color: rgba(106,0,56,.12); } }
+
+    /* BestTech Engineering brand refinement: high contrast, restrained burgundy, technical diagrams */
+    :root {
+      --ink:#252525; --ink-2:#303234; --panel:#383A3C; --panel-2:#414345;
+      --paper:#F8F1F5; --white:#F8F1F5; --muted:#D0D0D0; --muted-dark:#4A4A4A;
+      --line:rgba(217,217,217,.24); --line-light:rgba(74,74,74,.20);
+      --cyan:#D9D9D9; --blue:#6A0038; --lime:#F8F1F5; --violet:#BCAAB2;
+    }
+    body{background:#252525;color:#F8F1F5}
+    .topbar{background:rgba(248,241,245,.97);border-bottom:1px solid rgba(74,74,74,.16)}
+    .nav-links{color:#4A4A4A}.nav-links a:hover{color:#6A0038}
+    .nav-cta,.btn-primary{background:#6A0038;color:#F8F1F5}
+    .brand-logo{width:220px;height:auto;display:block}.brand{min-width:220px}
+    .brand-mark,.brand-name,.brand-sub{display:none}
+    .eyebrow{color:#D9D9D9}
+    .section.light .eyebrow,.academy-card .eyebrow{color:#6A0038}
+    .gradient-text{background:none;color:#F8F1F5;-webkit-text-fill-color:#F8F1F5}
+    .section.light .gradient-text{color:#6A0038;-webkit-text-fill-color:#6A0038}
+    .hero{background:linear-gradient(135deg,#252525 0%,#303234 58%,#383A3C 100%)}
+    .hero::before{opacity:.13;background-image:linear-gradient(rgba(217,217,217,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(217,217,217,.18) 1px,transparent 1px)}
+    .floating-label{border-color:rgba(217,217,217,.35);background:rgba(37,37,37,.94);color:#F8F1F5}
+    .floating-label b{color:#F8F1F5}.pulse{background:#F8F1F5;box-shadow:0 0 10px rgba(248,241,245,.3)}
+    .trust-strip{background:#303234}.trust-tags span::before{color:#BCAAB2}
+    .pillar{background:linear-gradient(145deg,#383A3C,#303234);border-color:rgba(217,217,217,.28)}
+    .pillar:hover{border-color:#BCAAB2}.pillar-num,.pillar-icon{color:#F8F1F5}
+    .pillar-icon{border-color:rgba(217,217,217,.48)}.pillar .corner{border-color:rgba(217,217,217,.16)}
+    .auto-card{background:#fff}.auto-card .num{color:#6A0038}
+    .tag{border-color:rgba(106,0,56,.22);color:#4A4A4A}
+    .automation-note{background:#EDE5E9;color:#4A4A4A}
+    .sim-card{background:#303234;border-color:rgba(217,217,217,.28)}
+    .sim-card:hover{background:#383A3C;border-color:#BCAAB2}
+    .sim-card .sim-index,.sim-card .sim-tags{color:#D9D9D9}
+    .scope-note{border-left-color:#BCAAB2}
+    .ai-section{background:linear-gradient(145deg,#303234,#252525 72%)}
+    .ai-stack{background:#303234;border-color:rgba(217,217,217,.32)}
+    .stack-icon{border-color:rgba(217,217,217,.45);color:#F8F1F5}
+    .stack-state{color:#D9D9D9}.academy-card.dark{background:#303234}
+    .academy-card .decor{border-color:rgba(106,0,56,.18);box-shadow:0 0 0 22px rgba(106,0,56,.025),0 0 0 45px rgba(106,0,56,.018)}
+    .industry span{color:#D9D9D9}.industry{background:#303234}
+    .step-num{color:#6A0038}
+    .insight-card{border:1px solid rgba(217,217,217,.28);border-radius:18px;overflow:hidden;background:#303234}
+    .insight-art{background:#383A3C;border-bottom:1px solid rgba(217,217,217,.2)}
+    .insight-type{color:#D9D9D9}.contact{background:#303234}
+    .contact-mail{color:#F8F1F5;border-color:#BCAAB2}
+    footer{background:#F8F1F5;color:#4A4A4A}
+    .footer-small,.footer-links{color:#4A4A4A}.footer-brand .brand-logo{width:220px}
+    .btn-secondary{border-color:rgba(217,217,217,.55)}.btn-secondary:hover{border-color:#F8F1F5}
+    .sim-card h3,.pillar h3,.insight-body h3{color:#F8F1F5}
+    .section.light h2,.section.light h3{color:#252525}
+    @media(max-width:760px){.brand-logo{width:185px}.brand{min-width:185px}.hero-visual{min-height:360px}}
+
   </style>
 </head>
 <body>
@@ -270,7 +321,7 @@
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-copy reveal">
-          <div class="eyebrow">BestTech Engineering · Pune, India</div>
+          <div class="eyebrow">BestTech Engineering · </div>
           <h1><span>Engineering,</span><span class="gradient-text">connected.</span><span>Intelligence in motion.</span></h1>
           <p class="lead">We connect engineering expertise, simulation technology and intelligent automation to make complex workflows more repeatable, insightful and scalable.</p>
           <div class="hero-actions">
@@ -283,33 +334,62 @@
           <div class="floating-label fl-one"><b>01 / GEOMETRY</b>CAD · Mesh · Design space</div>
           <div class="floating-label fl-two"><b>02 / PHYSICS</b>Flow · Heat · Structure</div>
           <div class="floating-label fl-three"><b>03 / INTELLIGENCE</b>Data · Models · Decisions</div>
-          <svg viewBox="0 0 620 520" role="img" aria-label="Abstract mesh geometry with simulation contours">
+          <svg viewBox="0 0 620 520" role="img" aria-label="Engineering workflow diagram linking geometry, meshing, simulation, validation and reporting">
             <defs>
-              <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6A0038" stop-opacity=".85"/><stop offset=".5" stop-color="#8E315D" stop-opacity=".55"/><stop offset="1" stop-color="#B96A8A" stop-opacity=".18"/></linearGradient>
-              <radialGradient id="glow"><stop offset="0" stop-color="#6A0038" stop-opacity=".26"/><stop offset="1" stop-color="#6A0038" stop-opacity="0"/></radialGradient>
-              <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+              <linearGradient id="panelFill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F8F1F5" stop-opacity=".10"/>
+                <stop offset="1" stop-color="#D9D9D9" stop-opacity=".025"/>
+              </linearGradient>
+              <linearGradient id="contour" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#6A0038" stop-opacity=".82"/>
+                <stop offset=".55" stop-color="#A77B8D" stop-opacity=".42"/>
+                <stop offset="1" stop-color="#F8F1F5" stop-opacity=".08"/>
+              </linearGradient>
             </defs>
-            <circle cx="330" cy="260" r="225" fill="url(#glow)"/>
-            <g fill="none" stroke="#5b9cb5" stroke-opacity=".3">
-              <ellipse cx="335" cy="260" rx="238" ry="92" transform="rotate(-24 335 260)"/>
-              <ellipse cx="335" cy="260" rx="200" ry="68" transform="rotate(-24 335 260)"/>
-              <ellipse cx="335" cy="260" rx="160" ry="46" transform="rotate(-24 335 260)"/>
-              <path d="M70 330 C160 180 270 125 500 160" stroke-dasharray="4 8"/>
-              <path d="M100 380 C210 240 340 205 560 220" stroke-dasharray="2 9"/>
+            <g stroke="#D9D9D9" stroke-opacity=".14" stroke-width="1">
+              <path d="M25 70H595M25 150H595M25 230H595M25 310H595M25 390H595M25 470H595"/>
+              <path d="M75 35V485M155 35V485M235 35V485M315 35V485M395 35V485M475 35V485M555 35V485"/>
             </g>
-            <g transform="translate(92 72) rotate(-14 230 180)">
-              <path d="M80 270 L160 100 L330 55 L445 145 L400 310 L220 370 Z" fill="url(#surface)" fill-opacity=".18" stroke="#75dce9" stroke-opacity=".8" stroke-width="1.4"/>
-              <path d="M80 270 L220 370 L400 310 M160 100 L220 370 M330 55 L400 310 M445 145 L220 370 M80 270 L330 55 M160 100 L445 145" fill="none" stroke="#78d6e8" stroke-opacity=".62" stroke-width="1"/>
-              <g stroke="#8E315D" stroke-opacity=".55" stroke-width=".8">
-                <path d="M110 205 L390 220 M135 155 L425 180 M180 95 L420 270 M120 300 L360 90 M180 340 L440 150"/>
-                <path d="M120 170 L160 100 L445 145 M95 240 L400 310 M160 100 L80 270"/>
+            <rect x="35" y="54" width="550" height="405" rx="18" fill="url(#panelFill)" stroke="#D9D9D9" stroke-opacity=".42"/>
+            <g font-family="DM Mono, monospace" font-size="10" fill="#F8F1F5" letter-spacing="1">
+              <text x="58" y="86">ENGINEERING WORKFLOW</text>
+              <text x="58" y="430" fill="#D9D9D9">TRACEABLE INPUTS → VERIFIED OUTPUTS</text>
+            </g>
+            <g transform="translate(75 125)">
+              <rect x="0" y="0" width="105" height="74" rx="9" fill="#303234" stroke="#D9D9D9" stroke-opacity=".55"/>
+              <path d="M20 48L39 19L64 34L84 15M20 48L64 58L84 15" fill="none" stroke="#F8F1F5" stroke-width="1.5"/>
+              <g fill="#F8F1F5"><circle cx="20" cy="48" r="3"/><circle cx="39" cy="19" r="3"/><circle cx="64" cy="34" r="3"/><circle cx="84" cy="15" r="3"/></g>
+              <text x="52" y="96" text-anchor="middle" fill="#F8F1F5" font-family="DM Mono" font-size="9">GEOMETRY</text>
+            </g>
+            <path d="M183 162H218" stroke="#D9D9D9" stroke-width="1.5"/>
+            <path d="M211 156L219 162L211 168" fill="none" stroke="#D9D9D9" stroke-width="1.5"/>
+            <g transform="translate(225 125)">
+              <rect width="105" height="74" rx="9" fill="#303234" stroke="#D9D9D9" stroke-opacity=".55"/>
+              <g fill="none" stroke="#BCAAB2" stroke-width=".8">
+                <path d="M12 16L40 8L68 16L93 9M12 16L12 48L40 61L68 48L93 55M40 8V61M68 16V48M12 16L68 48L93 9M12 48L68 16L93 55"/>
               </g>
-              <g fill="#F8F1F5"><circle cx="160" cy="100" r="4"/><circle cx="330" cy="55" r="4"/><circle cx="445" cy="145" r="4"/><circle cx="400" cy="310" r="4"/><circle cx="220" cy="370" r="4"/><circle cx="80" cy="270" r="4"/></g>
+              <text x="52" y="96" text-anchor="middle" fill="#F8F1F5" font-family="DM Mono" font-size="9">MESH</text>
             </g>
-            <g fill="#6A0038"><circle cx="525" cy="145" r="4"/><circle cx="95" cy="420" r="3"/><circle cx="470" cy="390" r="3"/></g>
-            <g stroke="#6A0038" stroke-opacity=".5"><path d="M525 145 h35 M95 420 h-28 M470 390 v24"/></g>
-            <text x="440" y="128" fill="#a9bdcd" font-family="DM Mono, monospace" font-size="9">FIELD / 03</text>
-            <text x="52" y="448" fill="#a9bdcd" font-family="DM Mono, monospace" font-size="9">MESH / 3D</text>
+            <path d="M333 162H368" stroke="#D9D9D9" stroke-width="1.5"/>
+            <path d="M361 156L369 162L361 168" fill="none" stroke="#D9D9D9" stroke-width="1.5"/>
+            <g transform="translate(375 125)">
+              <rect width="150" height="74" rx="9" fill="#303234" stroke="#D9D9D9" stroke-opacity=".55"/>
+              <path d="M12 55C30 14 48 14 65 36S99 65 137 18" fill="none" stroke="#F8F1F5" stroke-width="1.6"/>
+              <path d="M12 60C32 28 50 25 68 42S104 69 137 31" fill="none" stroke="#9B7786" stroke-width="1.2" stroke-dasharray="4 4"/>
+              <circle cx="65" cy="36" r="3" fill="#F8F1F5"/><circle cx="137" cy="18" r="3" fill="#6A0038"/>
+              <text x="75" y="96" text-anchor="middle" fill="#F8F1F5" font-family="DM Mono" font-size="9">SOLVE / PHYSICS</text>
+            </g>
+            <path d="M450 234V272H340V298" stroke="#D9D9D9" stroke-opacity=".7" fill="none" stroke-width="1.5"/>
+            <path d="M334 290L340 299L346 290" stroke="#D9D9D9" fill="none" stroke-width="1.5"/>
+            <g transform="translate(235 300)">
+              <rect width="210" height="92" rx="10" fill="#303234" stroke="#D9D9D9" stroke-opacity=".55"/>
+              <g transform="translate(14 12)">
+                <path d="M0 58L22 36L45 44L68 9L91 22L114 3L137 29L160 12L182 34V68H0Z" fill="url(#contour)" opacity=".8"/>
+                <path d="M0 58L22 36L45 44L68 9L91 22L114 3L137 29L160 12L182 34" fill="none" stroke="#F8F1F5" stroke-width="1.2"/>
+                <path d="M0 68H182M0 68V0" stroke="#D9D9D9" stroke-opacity=".55"/>
+              </g>
+              <text x="105" y="83" text-anchor="middle" fill="#F8F1F5" font-family="DM Mono" font-size="8">VALIDATE · REPORT · DECIDE</text>
+            </g>
           </svg>
           <div class="visual-caption">A connected engineering workflow / conceptual visual</div>
         </div>
@@ -339,7 +419,7 @@
       <div class="container automation-layout">
         <div class="automation-intro reveal">
           <div class="eyebrow">Engineering Automation Lab</div>
-          <h2>Less manual work.<br><span style="color:#277f91">More engineering flow.</span></h2>
+          <h2>Less manual work.<br><span style="color:#6A0038">More engineering flow.</span></h2>
           <p class="section-copy">Automation is not limited to writing Python scripts. It is the systematic improvement of the complete engineering workflow: data in, engineering decisions through, trusted outputs out.</p>
           <a class="btn btn-primary" href="#contact">Map an automation opportunity <span>↗</span></a>
           <div class="automation-note"><strong>Our approach:</strong> start with the engineer's actual process, remove friction, preserve review points, and make the workflow traceable and maintainable.</div>
@@ -422,7 +502,7 @@
 
     <section class="section light" id="academy">
       <div class="container">
-        <div class="section-head reveal"><div><div class="eyebrow">BestTech Engineering Academy</div><h2>Build skills by<br><span style="color:#277f91">building real workflows.</span></h2></div><p class="section-copy">A practical learning environment for students, graduates and working engineers who want to understand how modern engineering work is actually delivered.</p></div>
+        <div class="section-head reveal"><div><div class="eyebrow">BestTech Engineering Academy</div><h2>Build skills by<br><span style="color:#6A0038">building real workflows.</span></h2></div><p class="section-copy">A practical learning environment for students, graduates and working engineers who want to understand how modern engineering work is actually delivered.</p></div>
         <div class="academy-grid">
           <article class="academy-card reveal"><div class="eyebrow">01 / INDUSTRY-READY LEARNING</div><h3>Engineering workflow programmes</h3><p>Learn the complete chain: engineering fundamentals, CAD and CAE workflows, data handling, scripting, quality checks and technical communication.</p><a class="arrow-link" href="mailto:info@btengg.com?subject=Engineering%20Academy%20Enquiry">Enquire about programmes <span>↗</span></a><div class="decor"></div></article>
           <article class="academy-card dark reveal"><div class="eyebrow">02 / AUTOMATION & AI</div><h3>From engineer to workflow builder</h3><p>Develop practical capability in Python, APIs, simulation automation, data versioning, visualisation and introductory physics AI.</p><a class="arrow-link" href="mailto:info@btengg.com?subject=Automation%20and%20AI%20Learning%20Enquiry">Discuss learning pathways <span>↗</span></a><div class="decor"></div></article>
@@ -455,13 +535,28 @@
       </div>
     </section>
 
-    <section class="section" id="insights" style="background:#091725">
+    <section class="section" id="insights" style="background:#252525">
       <div class="container">
         <div class="section-head reveal"><div><div class="eyebrow">Technical perspectives</div><h2>Ideas for the <span class="gradient-text">next engineering workflow.</span></h2></div><p class="section-copy">A developing knowledge library on practical engineering automation, simulation quality, data foundations and physics-aware AI.</p></div>
         <div class="insight-grid">
-          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true"><g fill="none" stroke="#6A0038" stroke-opacity=".7"><path d="M20 120 L95 35 L165 90 L235 25 L335 85"/><path d="M20 140 L95 55 L165 110 L235 45 L335 105" stroke-opacity=".25"/><path d="M95 35 V55 M165 90 V110 M235 25 V45" stroke-dasharray="3 4"/></g><g fill="#F8F1F5"><circle cx="95" cy="35" r="4"/><circle cx="165" cy="90" r="4"/><circle cx="235" cy="25" r="4"/></g><g fill="#9cb0c3" font-family="DM Mono" font-size="8"><text x="18" y="18">INPUT</text><text x="280" y="145">OUTPUT</text></g></svg></div><div class="insight-body"><span class="insight-type">Workflow architecture</span><h3>Designing a reliable simulation automation pipeline</h3><p>How to connect geometry, meshing, solver execution, post-processing and review without creating a fragile chain of scripts.</p></div></article>
-          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true"><g stroke="#8E315D" stroke-opacity=".45" fill="none"><path d="M35 120 C70 35 110 35 145 85 S220 135 255 70 S310 25 340 40"/><path d="M35 135 C70 50 110 50 145 100 S220 150 255 85 S310 40 340 55" stroke-dasharray="4 5"/></g><g fill="#6A0038"><circle cx="35" cy="120" r="3"/><circle cx="145" cy="85" r="3"/><circle cx="255" cy="70" r="3"/><circle cx="340" cy="40" r="3"/></g><path d="M35 120 H340" stroke="#a7b7c7" stroke-opacity=".25" stroke-dasharray="2 6"/></svg></div><div class="insight-body"><span class="insight-type">Simulation data</span><h3>Making CAE data usable beyond the project folder</h3><p>Why consistent metadata, version control, naming rules and traceability matter when simulation results become a long-term engineering asset.</p></div></article>
-          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true"><g fill="none" stroke="#6A0038" stroke-opacity=".6"><rect x="28" y="30" width="78" height="100" rx="6"/><rect x="141" y="30" width="78" height="100" rx="6"/><rect x="254" y="30" width="78" height="100" rx="6"/><path d="M106 80 H141 M219 80 H254"/><path d="M132 74 L141 80 L132 86 M245 74 L254 80 L245 86"/></g><g fill="#F8F1F5" font-family="DM Mono" font-size="9" text-anchor="middle"><text x="67" y="85">PHYSICS</text><text x="180" y="85">DATA</text><text x="293" y="85">MODEL</text></g></svg></div><div class="insight-body"><span class="insight-type">Physics AI foundations</span><h3>Preparing engineering datasets for physics-aware ML</h3><p>From simulation fields and geometry to train/validation splits, physical constraints and uncertainty checks.</p></div></article>
+          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true">
+            <g fill="#303234" stroke="#D9D9D9" stroke-opacity=".55"><rect x="10" y="43" width="58" height="64" rx="6"/><rect x="82" y="43" width="58" height="64" rx="6"/><rect x="154" y="43" width="58" height="64" rx="6"/><rect x="226" y="43" width="58" height="64" rx="6"/><rect x="298" y="43" width="52" height="64" rx="6"/></g>
+            <g fill="#F8F1F5" font-family="DM Mono" font-size="8" text-anchor="middle"><text x="39" y="78">CAD</text><text x="111" y="78">MESH</text><text x="183" y="78">SOLVE</text><text x="255" y="78">POST</text><text x="324" y="78">QA</text></g>
+            <g stroke="#BCAAB2" stroke-width="1.5" fill="none"><path d="M68 75H82M140 75H154M212 75H226M284 75H298"/><path d="M76 70L82 75L76 80M148 70L154 75L148 80M220 70L226 75L220 80M292 70L298 75L292 80"/></g>
+            <g fill="#D9D9D9" font-family="DM Mono" font-size="8"><text x="10" y="24">INPUT</text><text x="286" y="130">REVIEWED OUTPUT</text></g></svg></div>
+            <div class="insight-body"><span class="insight-type">Workflow architecture</span><h3>Designing a reliable simulation automation pipeline</h3><p>How to connect geometry, meshing, solver execution, post-processing and review without creating a fragile chain of scripts.</p></div></article>
+          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true">
+            <g transform="translate(35 15)" stroke="#D9D9D9" stroke-opacity=".55" fill="none" stroke-width=".8"><path d="M0 15L42 0L85 15L128 0L171 15L214 0L257 15M0 55L42 40L85 55L128 40L171 55L214 40L257 55M0 95L42 80L85 95L128 80L171 95L214 80L257 95"/><path d="M0 15V95M42 0V80M85 15V95M128 0V80M171 15V95M214 0V80M257 15V95"/></g>
+            <g fill="none" stroke-width="2"><path d="M36 99C72 28 104 26 136 72S205 122 239 60S294 24 326 44" stroke="#F8F1F5"/><path d="M36 112C72 50 104 48 136 84S205 135 239 78S294 42 326 59" stroke="#9B7786" stroke-dasharray="4 4"/></g>
+            <g fill="#F8F1F5"><circle cx="136" cy="72" r="3"/><circle cx="239" cy="60" r="3"/></g><g fill="#D9D9D9" font-family="DM Mono" font-size="8"><text x="16" y="14">FIELD DATA / MESH</text><text x="268" y="145">VERSIONED</text></g></svg></div>
+            <div class="insight-body"><span class="insight-type">Simulation data</span><h3>Making CAE data usable beyond the project folder</h3><p>Why consistent metadata, version control, naming rules and traceability matter when simulation results become a long-term engineering asset.</p></div></article>
+          <article class="insight-card reveal"><div class="insight-art"><svg viewBox="0 0 360 160" aria-hidden="true">
+            <g fill="#303234" stroke="#D9D9D9" stroke-opacity=".55"><rect x="15" y="30" width="92" height="94" rx="7"/><rect x="134" y="30" width="92" height="94" rx="7"/><rect x="253" y="30" width="92" height="94" rx="7"/></g>
+            <g fill="#F8F1F5" font-family="DM Mono" font-size="9" text-anchor="middle"><text x="61" y="57">PHYSICS</text><text x="180" y="57">MODEL</text><text x="299" y="57">DECISION</text></g>
+            <g stroke="#BCAAB2" stroke-width="1.4" fill="none"><path d="M107 77H134M226 77H253"/><path d="M127 71L134 77L127 83M246 71L253 77L246 83"/></g>
+            <g stroke="#D9D9D9" stroke-opacity=".7" fill="none"><path d="M30 94H92M30 101H80M150 94H210M150 101H199M269 94H329M269 101H318"/></g>
+            <text x="180" y="145" fill="#D9D9D9" font-family="DM Mono" font-size="8" text-anchor="middle">DATA · CONSTRAINTS · VALIDATION</text></svg></div>
+            <div class="insight-body"><span class="insight-type">Physics AI foundations</span><h3>Preparing engineering datasets for physics-aware ML</h3><p>From simulation fields and geometry to train/validation splits, physical constraints and uncertainty checks.</p></div></article>
         </div>
       </div>
     </section>
