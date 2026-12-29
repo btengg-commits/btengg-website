@@ -412,7 +412,47 @@
       .tag { font-size: 10.5px; }
     }
 
-  </style>
+  
+    /* Contrast refinements: dark sections and dark Academy card */
+    .step-num {
+      color: #E7A9C2 !important;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .12em;
+    }
+    .step h3 {
+      color: #F8F1F5 !important;
+      font-size: 1.18rem;
+      line-height: 1.35;
+    }
+    .step p {
+      color: #C3C8CE !important;
+      font-size: 14px;
+      line-height: 1.75;
+    }
+    .academy-card.dark .eyebrow {
+      color: #E7A9C2 !important;
+    }
+    .academy-card.dark h3 {
+      color: #F8F1F5 !important;
+      font-size: clamp(21px, 2vw, 25px);
+      line-height: 1.3;
+    }
+    .academy-card.dark p {
+      color: #D5D9DE !important;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+    .academy-card.dark .arrow-link {
+      color: #F8F1F5 !important;
+    }
+    @media (max-width: 760px) {
+      .step p { font-size: 14px; }
+      .step-num { font-size: 11px; }
+      .academy-card.dark h3 { font-size: 22px; }
+    }
+
+</style>
 </head>
 <body>
   <header class="topbar">
