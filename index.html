@@ -121,7 +121,15 @@
     .sim-card .sim-image { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #101820; border-bottom: 1px solid var(--line); }
     .sim-card .sim-body { padding: 20px 22px 22px; }
     .sim-card .sim-index { display: inline-block; }
-    .advanced-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 14px; }
+    .advanced-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+    .advanced-card.featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.12fr .88fr; min-height: 330px; }
+    .advanced-card.featured img { height: 100%; min-height: 330px; aspect-ratio: auto; }
+    .advanced-card.featured .advanced-body { display: flex; flex-direction: column; justify-content: center; padding: clamp(26px,4vw,52px); }
+    .advanced-card.featured h3 { font-size: clamp(2rem,4vw,3.4rem); margin: 18px 0 12px; }
+    .advanced-card.featured p { font-size: 15px; max-width: 520px; }
+    .advanced-card:not(.featured) img { aspect-ratio: 16 / 9; }
+    .advanced-card:not(.featured) h3 { font-size: clamp(1.2rem,2vw,1.55rem); }
+    @media (max-width: 720px) { .advanced-card.featured { grid-column: auto; display: block; min-height: 0; } .advanced-card.featured img { min-height: 0; aspect-ratio: 16 / 9; } .advanced-card.featured .advanced-body { padding: 22px; } .advanced-card.featured h3 { font-size: 1.6rem; } }
     .advanced-card { overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.035); }
     .advanced-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #101820; }
     .advanced-card .advanced-body { padding: 17px 18px 19px; }
@@ -452,6 +460,67 @@
       .academy-card.dark h3 { font-size: 22px; }
     }
 
+
+
+    /* Advanced engineering gallery: featured Physics AI tile + four-card 2x2 grid. */
+    #advanced-engineering .advanced-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:20px;
+      align-items:stretch;
+    }
+    #advanced-engineering .advanced-card{min-width:0;overflow:hidden;}
+    #advanced-engineering .advanced-card:nth-child(1){
+      order:-1;
+      grid-column:1 / -1;
+      display:grid;
+      grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);
+      align-items:stretch;
+      min-height:340px;
+    }
+    #advanced-engineering .advanced-card:nth-child(1) img{
+      width:100%;
+      height:100%;
+      min-height:340px;
+      aspect-ratio:auto;
+      object-fit:contain;
+      border-bottom:0;
+      border-right:1px solid rgba(217,217,217,.18);
+    }
+    #advanced-engineering .advanced-card:nth-child(1) .advanced-body{
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      padding:clamp(26px,4vw,54px);
+    }
+    #advanced-engineering .advanced-card:nth-child(1) .sim-index{
+      color:#D9D9D9;
+      font-size:12px;
+      letter-spacing:.12em;
+    }
+    #advanced-engineering .advanced-card:nth-child(1) h3{
+      font-size:clamp(2rem,3.4vw,3.3rem);
+      line-height:1.08;
+      margin:18px 0 14px;
+    }
+    #advanced-engineering .advanced-card:nth-child(1) p{
+      max-width:48ch;
+      font-size:clamp(15px,1.25vw,18px);
+      line-height:1.75;
+    }
+    #advanced-engineering .advanced-card:not(:nth-child(2)) img{
+      aspect-ratio:16/9;
+      object-fit:contain;
+    }
+    @media(max-width:620px){
+      #advanced-engineering .advanced-grid{grid-template-columns:1fr;gap:14px}
+      #advanced-engineering .advanced-card:nth-child(1){grid-column:auto;grid-template-columns:1fr;min-height:0}
+      #advanced-engineering .advanced-card:nth-child(1) img{height:auto;min-height:0;aspect-ratio:16/9;border-right:0;border-bottom:1px solid rgba(217,217,217,.18)}
+      #advanced-engineering .advanced-card:nth-child(1) .advanced-body{padding:20px 21px 22px}
+      #advanced-engineering .advanced-card:nth-child(1) h3{font-size:1.8rem;margin:10px 0}
+      #advanced-engineering .advanced-card:nth-child(1) p{font-size:14px}
+    }
+
 </style>
 </head>
 <body>
@@ -617,8 +686,8 @@
           <p class="section-copy">Connect multiple physics, data and design methods to address complex engineering problems and support better-informed decisions.</p>
         </div>
         <div class="advanced-grid">
-          <article class="advanced-card reveal"><img src="assets/engineering/multiphysics-fsi.webp" alt="Multiphysics and fluid-structure interaction visualisation featuring a wind turbine blade" loading="lazy"><div class="advanced-body"><span class="sim-index">01 / COUPLED PHYSICS</span><h3>Multiphysics & FSI</h3><p>Fluid, thermal, structural and electromagnetic interactions across coupled engineering systems.</p></div></article>
-          <article class="advanced-card reveal"><img src="assets/engineering/physics-ai.webp" alt="Physics AI and scientific machine learning visualisation" loading="lazy"><div class="advanced-body"><span class="sim-index">02 / SCIENTIFIC ML</span><h3>Physics AI</h3><p>Surrogate models, PINNs, neural operators and data-driven engineering intelligence.</p></div></article>
+          <article class="advanced-card featured reveal"><img src="assets/engineering/physics-ai.webp" alt="Physics AI and scientific machine learning visualisation" loading="lazy"><div class="advanced-body"><span class="sim-index">01 / SCIENTIFIC ML</span><h3>Physics AI</h3><p>Surrogate models, PINNs, neural operators and data-driven engineering intelligence. Connect simulation, test data and engineering knowledge to build physics-aware predictive tools.</p></div></article>
+          <article class="advanced-card reveal"><img src="assets/engineering/multiphysics-fsi.webp" alt="Multiphysics and fluid-structure interaction visualisation featuring a wind turbine blade" loading="lazy"><div class="advanced-body"><span class="sim-index">02 / COUPLED PHYSICS</span><h3>Multiphysics & FSI</h3><p>Fluid, thermal, structural and electromagnetic interactions across coupled engineering systems.</p></div></article>
           <article class="advanced-card reveal"><img src="assets/engineering/generative-design.webp" alt="Generative design and topology optimisation visualisation" loading="lazy"><div class="advanced-body"><span class="sim-index">03 / DESIGN EXPLORATION</span><h3>Generative Design</h3><p>Topology optimisation, lightweight structures and performance-led design exploration.</p></div></article>
           <article class="advanced-card reveal"><img src="assets/engineering/digital-twins.webp" alt="Industrial digital twin visualisation" loading="lazy"><div class="advanced-body"><span class="sim-index">04 / CONNECTED SYSTEMS</span><h3>Digital Twins</h3><p>Virtual models connected to data for performance, monitoring and lifecycle insights.</p></div></article>
           <article class="advanced-card reveal"><img src="assets/engineering/mdao-optimisation.webp" alt="Multidisciplinary design optimisation visualisation" loading="lazy"><div class="advanced-body"><span class="sim-index">05 / OPTIMISATION</span><h3>MDAO & Optimisation</h3><p>Design space exploration, sensitivity, trade-offs and uncertainty-aware optimisation.</p></div></article>
